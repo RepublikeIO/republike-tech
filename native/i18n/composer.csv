@@ -1,7 +1,7 @@
 key,en,fr,it,es,context
 composer.title.new,Create,Créer,Crea,Crear,"DA create-header title for a new post (Figma E01 ""DA/En-tête de création""); the unified ""Créer"" verb replaces ""Nouvelle publication"""
 composer.title.reply,Reply,Répondre,Rispondi,Responder,mt: Title of the reply composer sheet (fr/it/es)
-composer.title.edit,Edit post,Modifier la publication,Modifica post,Editar publicación,mt: Title of the edit-post composer sheet (fr/it/es)
+composer.title.edit,Edit,Modifier,Modifica,Editar,"DA create-header title for an edit (Figma DA/En-tête de création Mode=Modifier, SCRUM-452)"
 composer.title.repost,Create,Créer,Crea,Crear,"DA create-header title for a repost (Figma E05); the unified ""Créer"" verb matches the new-post header"
 composer.reply.placeholder,Write your reply,Écrivez votre réponse,Scrivi la tua risposta,Escribe tu respuesta,mt: Text-editor placeholder in the reply composer (fr/it/es)
 composer.repost.placeholder,Add a comment,Ajoutez un commentaire,Aggiungi un commento,Añade un comentario,mt: Text-editor placeholder in the repost composer; a comment is required (fr/it/es)

@@ -19,3 +19,4 @@ search.error.title,Something went wrong,Un problème est survenu,Qualcosa è and
 search.error.loadFailed,Couldn’t run that search.,Impossible d’effectuer la recherche.,Impossibile eseguire la ricerca.,No se pudo realizar la búsqueda.,Error-state body when a search request fails
 search.hashtag.name,#{name},#{name},#{name},#{name},"Hashtag name shown as the title of a hashtag search result ({name} placeholder, no localised text)"
 search.hashtag.postCount,{count} posts,{count} publications,{count} post,{count} publicaciones,Subtitle on a hashtag search result showing its publication count (count placeholder)
+search.header.title,Search,Recherche,Ricerca,Búsqueda,"Title of the Search blue band, shown in capitals by the condensed title style (DA créative Search 1377:2465; SCRUM-561)"
