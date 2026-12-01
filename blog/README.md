@@ -6,6 +6,7 @@ Weekly technical updates from the Republike engineering team, published every Fr
 
 | Date | Title |
 |---|---|
+| [Tuesday, December 1, 2026](2026-12-01.md) | The app is native now |
 | [Wednesday, September 30, 2026](2026-09-30.md) | Recognition in your own words, reputation you read instead of rank |
 | [Friday, September 18, 2026](2026-09-18.md) | Recognition you can hold, moderation you can contest |
 | [Saturday, September 12, 2026](2026-09-12.md) | The backlog goes live: Discover, threads, push, and posts with structure |
