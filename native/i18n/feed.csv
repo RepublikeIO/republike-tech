@@ -117,7 +117,6 @@ feed.qualify.anonymity,Your answers are anonymous.,Vos réponses sont anonymes.,
 feed.qualify.position.agree,Mostly agree,Plutôt d’accord,Piuttosto d’accordo,Más bien de acuerdo,Recognition position AGREE chip (Android ReactionSheets)
 feed.qualify.position.disagree,Mostly disagree,Plutôt pas d’accord,Piuttosto in disaccordo,Más bien en desacuerdo,Recognition position DISAGREE chip (Android ReactionSheets)
 feed.qualify.position.heading,AND DO YOU AGREE? (OPTIONAL),"SUR LE FOND, VOUS ÊTES ? (FACULTATIF)",E SEI D’ACCORDO? (FACOLTATIVO),¿Y ESTÁS DE ACUERDO? (OPCIONAL),Recognition optional position heading (Android ReactionSheets)
-feed.qualify.send,Send,Envoyer,Invia,Enviar,Recognition panel send button (Android ReactionSheets)
 feed.qualify.title,"To you, this post is…","Pour vous, ce contenu est…","Per te, questo contenuto è…","Para ti, este contenido es…",Recognition panel title (Android ReactionSheets)
 feed.tab.latelier,L’Atelier,L’Atelier,L'Atelier,L'Atelier,Feed mode tab label — L'Atelier (proper noun; Android FeedScreen)
 feed.poll.voteFailed,Couldn’t record your vote. Please try again.,Impossible d’enregistrer votre vote. Veuillez réessayer.,Impossibile registrare il voto. Riprova.,No se pudo registrar tu voto. Inténtalo de nuevo.,mt: Poll vote failure toast (fr/it/es; post.votePoll)
@@ -201,8 +200,6 @@ feed.qualification.label.perspective,Surprising,Étonnant,Sorprendente,Sorprende
 feed.qualification.label.action,Motivating,Motivant,Motivante,Motivador,"mt: Qualification label for the ACTION answer (SCRUM-494, Figma 671:7384; it/es machine-translated)"
 feed.qualification.label.resonance,Funny,Drôle,Divertente,Divertido,"mt: Qualification label for the RESONANCE answer (SCRUM-494, Figma 671:7384; it/es machine-translated)"
 feed.qualification.showDetails,See highlight details,Voir le détail des qualifications,Vedi i dettagli delle qualificazioni,Ver el detalle de las calificaciones,"mt: Accessibility hint on the qualification summary under a post, which opens the Réactions sheet (SCRUM-494; it/es machine-translated)"
-feed.qualify.sending,Sending…,Envoi en cours…,Invio in corso…,Enviando…,"Qualification panel send button while sending (SCRUM-541, Figma step Envoi)"
-feed.qualify.withdraw,Remove my highlight,Retirer ma qualification,Ritira la mia qualificazione,Retirar mi calificación,"Qualification panel button when the member unchecked their adjective (SCRUM-541, Figma step Retrait)"
 feed.qualification.summary.one,Highlighted by {{count}} person,{{count}} qualification,{{count}} qualificazione,{{count}} calificación,"Summary under a post and detail sheet title, 1 qualification ({{count}} may be compact; SCRUM-541)"
 feed.qualification.summary.other,Highlighted by {{count}} people,{{count}} qualifications,{{count}} qualificazioni,{{count}} calificaciones,"Summary under a post and detail sheet title, several qualifications ({{count}} may be compact, e.g. 1,2 k; SCRUM-541)"
 feed.qualify.title_reply,"To you, this reply is…","Pour vous, ce contenu est…","Per te, questa risposta è…","Para ti, esta respuesta es…",Qualification panel question on a reply (SCRUM-541; FR same as on a post)
