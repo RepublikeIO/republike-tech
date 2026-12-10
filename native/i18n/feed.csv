@@ -118,7 +118,7 @@ feed.qualify.position.agree,Mostly agree,Plutôt d’accord,Piuttosto d’accord
 feed.qualify.position.disagree,Mostly disagree,Plutôt pas d’accord,Piuttosto in disaccordo,Más bien en desacuerdo,Recognition position DISAGREE chip (Android ReactionSheets)
 feed.qualify.position.heading,AND DO YOU AGREE? (OPTIONAL),"SUR LE FOND, VOUS ÊTES ? (FACULTATIF)",E SEI D’ACCORDO? (FACOLTATIVO),¿Y ESTÁS DE ACUERDO? (OPCIONAL),Recognition optional position heading (Android ReactionSheets)
 feed.qualify.title,"To you, this post is…","Pour vous, ce contenu est…","Per te, questo contenuto è…","Para ti, este contenido es…",Recognition panel title (Android ReactionSheets)
-feed.tab.latelier,L’Atelier,L’Atelier,L'Atelier,L'Atelier,Feed mode tab label — L'Atelier (proper noun; Android FeedScreen)
+feed.tab.latelier,The Lab,Le Lab,Il Lab,El Lab,Feed mode tab label — renamed L'Atelier to Le Lab (SCRUM-663; Android FeedScreen)
 feed.poll.voteFailed,Couldn’t record your vote. Please try again.,Impossible d’enregistrer votre vote. Veuillez réessayer.,Impossibile registrare il voto. Riprova.,No se pudo registrar tu voto. Inténtalo de nuevo.,mt: Poll vote failure toast (fr/it/es; post.votePoll)
 feed.hashtag.title,Hashtags,Hashtags,Hashtag,Hashtags,"Navigation title of the hashtag page (D09 SCRUM-450)"
 feed.hashtag.followers,{{count}} followers,{{count}} abonnés,{{count}} follower,{{count}} seguidores,"Follower count line on the hashtag page header card (D09 SCRUM-450)"
@@ -212,3 +212,8 @@ feed.moderation.voted.body,Your vote has been recorded. Thanks for your particip
 feed.moderation.voted.title,You already voted,Vous avez déjà voté,Hai già votato,Ya has votado,"mt: Title of the already-voted state, the jury notification reopened after voting (F05 layout, SCRUM-463; en/fr/it/es)"
 feed.post.menu.removeBookmark,Remove from bookmarks,Retirer des favoris,Rimuovi dai segnalibri,Quitar de marcadores,Post-options sheet action removing an already-bookmarked post from the viewer's bookmarks (SCRUM-467)
 feed.recognition.position.thanks,"Thanks, noted","Merci, c’est noté","Grazie, preso nota","Gracias, anotado","Qualification position line, shown about 1.5 s after the member picks a position (SCRUM-556, Figma Ligne de position Merci)"
+feed.band.agora,Agora.,Agora.,Agora.,Ágora.,Creative DA feed band — Agora label (SCRUM-659; Android FeedScreen; it/es from PR)
+feed.band.agora.sentence,"Everything that’s posted, in order.","Tout ce qui est publié, dans l’ordre.","Tutto ciò che viene pubblicato, in ordine.","Todo lo que se publica, en orden.",Creative DA feed band — Agora sentence (SCRUM-659; Android FeedScreen; it/es from PR)
+feed.band.lab,The Lab.,Le Lab.,Il Lab.,El Lab.,Creative DA feed band — Lab label (SCRUM-659; Android FeedScreen; it/es from PR)
+feed.band.lab.sentence,"Bugs and suggestions, to improve Republike together.","Bugs et suggestions, pour améliorer Republike ensemble.","Bug e suggerimenti, per migliorare Republike insieme.","Errores y sugerencias, para mejorar Republike juntos.",Creative DA feed band — Lab sentence (SCRUM-659; Android FeedScreen; it/es from PR)
+feed.band.noAlgo,100% ALGO-FREE,100% SANS ALGO,100% SENZA ALGO,100% SIN ALGO,Creative DA feed band — no-algorithm tagline (SCRUM-659; Android FeedScreen; it/es from PR)
